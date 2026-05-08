@@ -1,0 +1,9 @@
+{
+  "github": {
+    "deploymentEnabled": false
+  },
+  "routes": [
+    { "handle": "filesystem" },
+    { "source": "/api/(.*)", "destination": "/api/$1" }
+  ]
+}

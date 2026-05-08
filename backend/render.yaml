@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: task-manager-api
+    env:
+      NODE_ENV: production
+      PORT: 3000
+      JWT_SECRET:
+        sync: false
+      DB_URL:
+        sync: false
+      SWAGGER_USER:
+        sync: false
+      SWAGGER_PASSWORD:
+        sync: false
+    buildCommand: npm install && npm run build --if-present
+    startCommand: npm start
+    healthCheckPath: /api/health
